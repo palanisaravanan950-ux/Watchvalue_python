@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WATCHVALUE - Intelligent Watch Resale Price Estimation
 
 Streamlit + MySQL (PyMySQL) + Pandas + Plotly. Prices are shown in Indian Rupees.
@@ -87,3 +88,6 @@ form validation, page rendering, admin login. It only touches records it creates
 * Deleting a reference record is only possible from the Admin dashboard.
 * Uploaded images are stored in `assets/watch_images/` and only the relative path is saved in MySQL.
 * Brand "Other" is kept as a catch-all with a lower brand factor.
+=======
+# Watchvalue_python
+>>>>>>> efde21233d9f30effc730e545992c1c9ad2ee595
